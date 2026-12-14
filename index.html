@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consultez le règlement officiel de la Tombola Beyond LE au Maroc.">
+  <title>Règlement officiel | Tombola Beyond LE</title>
+  <style>
+    :root{color-scheme:light;--ink:#20242a;--muted:#606873;--line:#e1e5e9;--bg:#f5f6f8;--accent:#20242a}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    header{background:#fff;border-bottom:1px solid var(--line)}
+    .wrap{width:min(1100px,calc(100% - 32px));margin:auto}
+    header .wrap{padding:22px 0}
+    .eyebrow{font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);font-weight:700}
+    h1{font-size:clamp(24px,4vw,34px);line-height:1.18;margin:7px 0 6px}
+    .subtitle{color:var(--muted);margin:0}
+    main{padding:24px 0 34px}
+    .toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+    .info{font-size:14px;color:var(--muted)}
+    .actions{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 16px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-size:14px;font-weight:650}
+    .btn.secondary{background:#fff;color:var(--ink);border:1px solid #cbd1d8}
+    .btn:focus-visible{outline:3px solid #4c9aff;outline-offset:3px}
+    .viewer{height:min(78vh,1000px);min-height:480px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.05)}
+    .viewer iframe{display:block;width:100%;height:100%;border:0}
+    .fallback{margin:14px 0 0;font-size:14px;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:18px 0 28px;color:var(--muted);font-size:13px}
+    @media(max-width:600px){.wrap{width:min(100% - 24px,1100px)}main{padding-top:16px}.viewer{height:72vh;min-height:400px}.actions{width:100%}.btn{flex:1}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+    <div class="eyebrow">Philip Morris Maghreb SARL</div>
+    <h1>Termes et conditions</h1>
+    <p class="subtitle">Tombola Beyond LE · Maroc</p>
+  </div></header>
+  <main class="wrap">
+    <div class="toolbar">
+      <span class="info">Règlement officiel · Document PDF · 6 pages</span>
+      <div class="actions">
+        <a class="btn secondary" href="reglement.pdf" target="_blank" rel="noopener">Ouvrir le PDF ↗</a>
+        <a class="btn" href="reglement.pdf" download="Reglement-Tombola-Beyond-LE-Maroc.pdf">Télécharger le PDF ↓</a>
+      </div>
+    </div>
+    <section class="viewer" aria-label="Lecteur du règlement officiel">
+      <iframe src="reglement.pdf#view=FitH" title="Règlement officiel Tombola Beyond LE" loading="eager">
+        <p>Votre navigateur ne peut pas afficher le PDF. <a href="reglement.pdf">Ouvrir le règlement</a>.</p>
+      </iframe>
+    </section>
+    <p class="fallback">Si le document ne s’affiche pas sur votre téléphone, utilisez « Ouvrir le PDF » ci-dessus.</p>
+  </main>
+  <footer><div class="wrap">Le document affiché est le règlement fourni, sans modification de son contenu.</div></footer>
+</body>
+</html>
